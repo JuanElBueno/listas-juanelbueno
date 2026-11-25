@@ -6,35 +6,35 @@
                            "icono":  "https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MLIGA.png",
                            "canales":  [
                                            {
-                                               "nombre":  "M+ LaLiga 1-1",
+                                               "nombre":  "M+ LaLiga 1-1 (NO VA POR EL MOMENTO)",
                                                "enlace":  "acestream://2c90acc97a9d80dbaa5c13efaff0967a57aa31bd"
                                            },
                                            {
-                                               "nombre":  "M+ LaLiga 1-2",
+                                               "nombre":  "M+ LaLiga 1-2 (NO VA POR EL MOMENTO)",
                                                "enlace":  "acestream://a6c284e70d65e82171536ba58d8457e2c6fe6ff2"
                                            },
                                            {
-                                               "nombre":  "M+ LaLiga 1-3",
+                                               "nombre":  "M+ LaLiga 1-3 (NO VA POR EL MOMENTO)",
                                                "enlace":  "acestream://2edbaced018a9b39fd66c695a0bdca5d9d54f667"
                                            },
                                            {
-                                               "nombre":  "M+ LaLiga 1-4",
+                                               "nombre":  "M+ LaLiga 1-4 (NO VA POR EL MOMENTO)",
                                                "enlace":  "acestream://10f8b302cc3b2eb96ee53130286988f07845467a"
                                            },
                                            {
-                                               "nombre":  "M+ LaLiga 1-5",
+                                               "nombre":  "M+ LaLiga 1-5 (NO VA POR EL MOMENTO)",
                                                "enlace":  "acestream://9a38eeaf69cbb004ec09583cbea626f326f49f49"
                                            },
                                            {
-                                               "nombre":  "M+ LaLiga 1-6",
+                                               "nombre":  "M+ LaLiga 1-6 (NO VA POR EL MOMENTO)",
                                                "enlace":  "acestream://18b5d3d96b259a772d2ef4817fe6983e111ae6a9"
                                            },
                                            {
-                                               "nombre":  "M+ LaLiga 1-7",
+                                               "nombre":  "M+ LaLiga 1-7 (NO VA POR EL MOMENTO)",
                                                "enlace":  "acestream://045fd3d76dfd193437543d8104d04d868d29bb41"
                                            },
                                            {
-                                               "nombre":  "M+ LaLiga 1-8",
+                                               "nombre":  "M+ LaLiga 1-8 (NO VA POR EL MOMENTO)",
                                                "enlace":  "acestream://a037fc909bdc14f3741e8e357ab255c5eb50db3c"
                                            },
                                            {
@@ -269,54 +269,50 @@
                                            },
                                            {
                                                "nombre":  "Champions 1-2",
-                                               "enlace":  "acestream://76f0f810b6f72d5e98d188689526a052b0900ac5"
-                                           },
-                                           {
-                                               "nombre":  "Champions 1-3",
                                                "enlace":  "acestream://3a996d7b2b971e9e3ddd42784081de12f8d1c483"
                                            },
                                            {
-                                               "nombre":  "Champions 1-4",
+                                               "nombre":  "Champions 1-3",
                                                "enlace":  "acestream://210da6e1ee579e8963e62b47e943687e0c86ea03"
                                            },
                                            {
-                                               "nombre":  "Champions 1-5",
+                                               "nombre":  "Champions 1-4",
                                                "enlace":  "acestream://ff0e1806dc0529bc6fdf5246508813fffb3f2fd1"
                                            },
                                            {
-                                               "nombre":  "Champions 1-6",
+                                               "nombre":  "Champions 1-5",
                                                "enlace":  "acestream://ecbca54159ba47f1873b90f0ea2db6f35f15465b"
                                            },
                                            {
-                                               "nombre":  "Champions 1-7",
+                                               "nombre":  "Champions 1-6",
                                                "enlace":  "acestream://9c50223858795ed2360934c389db8ad39b89fbce"
                                            },
                                            {
-                                               "nombre":  "Champions 1-8",
+                                               "nombre":  "Champions 1-7",
                                                "enlace":  "acestream://8308bca81e6e712089b1b42b4a4cc29f7cb2c0d0"
                                            },
                                            {
-                                               "nombre":  "Champions 1-9",
+                                               "nombre":  "Champions 1-8",
                                                "enlace":  "acestream://0f456a24bd967d963f3023dcaf9b85fc18c60b32"
                                            },
                                            {
-                                               "nombre":  "Champions 1-10",
+                                               "nombre":  "Champions 1-9",
                                                "enlace":  "acestream://6791c61745373ccba7bc7d97798a3a1399401067"
                                            },
                                            {
-                                               "nombre":  "Champions 1-11",
+                                               "nombre":  "Champions 1-10",
                                                "enlace":  "acestream://9ecf7d06c6ed24a6b4a7a76f7ff4951bd89e9f7a"
                                            },
                                            {
-                                               "nombre":  "Champions 1-12",
+                                               "nombre":  "Champions 1-11",
                                                "enlace":  "acestream://bf0fd04f544d9c1f555bc8f4b53ff9c2d292b295"
                                            },
                                            {
-                                               "nombre":  "Champions 1-13",
+                                               "nombre":  "Champions 1-12",
                                                "enlace":  "acestream://680695cb3706332b7c52fa8daa07a4774391487f"
                                            },
                                            {
-                                               "nombre":  "Champions 1-14",
+                                               "nombre":  "Champions 1-13",
                                                "enlace":  "acestream://f864e99d6190874b1dd0a19759ffa6c06c779a7d"
                                            },
                                            {
