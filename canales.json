@@ -6,6 +6,70 @@
                            "icono":  "https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MLIGA.png",
                            "canales":  [
                                            {
+                                               "nombre":  "DAZN LaLiga 720p **",
+                                               "enlace":  "acestream://83185fe4654f8b2179a2df4413603f4f6e360342"
+                                           },
+                                           {
+                                               "nombre":  "DAZN LaLiga 1080p **",
+                                               "enlace":  "acestream://ddbd2389d50d9acd219a146c2167ce560967cbf9"
+                                           },
+                                           {
+                                               "nombre":  "DAZN LaLiga 2 720p *",
+                                               "enlace":  "acestream://61fe658e615d04ac13050277ab25805cf1425b32"
+                                           },
+                                           {
+                                               "nombre":  "DAZN LaLiga 2 720p **",
+                                               "enlace":  "acestream://262d567a75fb805aa41903be38dc29457273325c"
+                                           },
+                                           {
+                                               "nombre":  "DAZN LaLiga 2 1080p *",
+                                               "enlace":  "acestream://eebdac2e7dbf18bf772a1c8e328d67652010837d"
+                                           },
+                                           {
+                                               "nombre":  "DAZN LaLiga 2 1080p **",
+                                               "enlace":  "acestream://da56e9f47f83bc530aefac6505766fa69d740f4a"
+                                           },
+                                           {
+                                               "nombre":  "M+ LaLiga 720p *",
+                                               "enlace":  "acestream://086eda0912d34fbe8f15062230ab6af04a3f72c7"
+                                           },
+                                           {
+                                               "nombre":  "M+ LaLiga 720p **",
+                                               "enlace":  "acestream://39016e498bcd8cf6d5f23572e91e6c069b3393d8"
+                                           },
+                                           {
+                                               "nombre":  "M+ LaLiga 1080p **",
+                                               "enlace":  "acestream://4e82faeab71cc424d211394281d86899cbaa19ee"
+                                           },
+                                           {
+                                               "nombre":  "M+ LaLiga 1080p **",
+                                               "enlace":  "acestream://90e5a8dbd129a9a50e6cb83ac8484677985fbff4"
+                                           },
+                                           {
+                                               "nombre":  "M+ LaLiga 1080p **",
+                                               "enlace":  "acestream://c041c5dd05618566ef47dd30338775cc651cc3db"
+                                           },
+                                           {
+                                               "nombre":  "M+ LaLiga 2 720p **",
+                                               "enlace":  "acestream://fc1b403c32a8c255e6ae336fb4491f616ccd843a"
+                                           },
+                                           {
+                                               "nombre":  "M+ LaLiga 2 1080p **",
+                                               "enlace":  "acestream://772df7870095d32752a57ab40eaad5f99993adfb"
+                                           },
+                                           {
+                                               "nombre":  "M+ LaLiga 3 720p **",
+                                               "enlace":  "acestream://138e8a3506f4aa76af448cf2651ec6b0038f2391"
+                                           },
+                                           {
+                                               "nombre":  "M+ LaLiga 3 1080p **",
+                                               "enlace":  "acestream://5b81438af970a0a51326c395f80e0ee79bf983d8"
+                                           },
+                                           {
+                                               "nombre":  "M+ LaLiga 4 720p **",
+                                               "enlace":  "acestream://f25196790e8f04988a421b1886caa58894b69222"
+                                           },
+                                           {
                                                "nombre":  "M. Liga 1-1",
                                                "enlace":  "acestream://39016e498bcd8cf6d5f23572e91e6c069b3393d8"
                                            },
