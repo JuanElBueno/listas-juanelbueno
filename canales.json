@@ -6,30 +6,6 @@
                            "icono":  "https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/MLIGA.png",
                            "canales":  [
                                            {
-                                               "nombre":  "DAZN LaLiga 720p **",
-                                               "enlace":  "acestream://83185fe4654f8b2179a2df4413603f4f6e360342"
-                                           },
-                                           {
-                                               "nombre":  "DAZN LaLiga 1080p **",
-                                               "enlace":  "acestream://ddbd2389d50d9acd219a146c2167ce560967cbf9"
-                                           },
-                                           {
-                                               "nombre":  "DAZN LaLiga 2 720p *",
-                                               "enlace":  "acestream://61fe658e615d04ac13050277ab25805cf1425b32"
-                                           },
-                                           {
-                                               "nombre":  "DAZN LaLiga 2 720p **",
-                                               "enlace":  "acestream://262d567a75fb805aa41903be38dc29457273325c"
-                                           },
-                                           {
-                                               "nombre":  "DAZN LaLiga 2 1080p *",
-                                               "enlace":  "acestream://eebdac2e7dbf18bf772a1c8e328d67652010837d"
-                                           },
-                                           {
-                                               "nombre":  "DAZN LaLiga 2 1080p **",
-                                               "enlace":  "acestream://da56e9f47f83bc530aefac6505766fa69d740f4a"
-                                           },
-                                           {
                                                "nombre":  "M+ LaLiga 720p *",
                                                "enlace":  "acestream://086eda0912d34fbe8f15062230ab6af04a3f72c7"
                                            },
@@ -1013,6 +989,30 @@
                            "nombre":  "DAZN La Liga",
                            "icono":  "https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/DAZNLI.png",
                            "canales":  [
+                                            {
+                                               "nombre":  "DAZN LaLiga 720p **",
+                                               "enlace":  "acestream://83185fe4654f8b2179a2df4413603f4f6e360342"
+                                           },
+                                           {
+                                               "nombre":  "DAZN LaLiga 1080p **",
+                                               "enlace":  "acestream://ddbd2389d50d9acd219a146c2167ce560967cbf9"
+                                           },
+                                           {
+                                               "nombre":  "DAZN LaLiga 2 720p *",
+                                               "enlace":  "acestream://61fe658e615d04ac13050277ab25805cf1425b32"
+                                           },
+                                           {
+                                               "nombre":  "DAZN LaLiga 2 720p **",
+                                               "enlace":  "acestream://262d567a75fb805aa41903be38dc29457273325c"
+                                           },
+                                           {
+                                               "nombre":  "DAZN LaLiga 2 1080p *",
+                                               "enlace":  "acestream://eebdac2e7dbf18bf772a1c8e328d67652010837d"
+                                           },
+                                           {
+                                               "nombre":  "DAZN LaLiga 2 1080p **",
+                                               "enlace":  "acestream://da56e9f47f83bc530aefac6505766fa69d740f4a"
+                                           },
                                            {
                                                "nombre":  "Dazn Liga 1",
                                                "enlace":  "acestream://83185fe4654f8b2179a2df4413603f4f6e360342"
